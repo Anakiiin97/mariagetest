@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mariage de Fred et Roro — 17 juillet 2027</title>
-    <!-- Chargement de Tailwind CSS pour la mise en page -->
+    <title>Mariage de Frédérike et Romain — 17 juillet 2027</title>
+    <!-- Chargement de Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Chargement des polices Google Fonts : Great Vibes (titre calligraphique) et Inter (corps de texte) -->
+    <!-- Chargement des polices Google Fonts : Great Vibes et Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
     <script>
         tailwind.config = {
             theme: {
@@ -19,65 +19,71 @@
                         sans: ['Inter', 'sans-serif'],
                     },
                     colors: {
-                        pastel: {
-                            light: '#fdf9fa',
-                            soft: '#fae8ec',
-                            main: '#eeb8c4',
-                            hover: '#e5a3b2',
-                            dark: '#c97d8e',
-                        }
+                        ivoire: '#faf7f2',
+                        bordeaux: {
+                            DEFAULT: '#6e1f30',
+                            hover: '#561725',
+                            light: '#f4eaec',
+                            border: '#d9c2c6',
+                        },
+                        sauge: '#8a9a86',
                     }
                 }
             }
         }
     </script>
 </head>
-<body class="bg-pastel-light text-[#333333] font-sans antialiased min-h-screen flex flex-col justify-between selection:bg-pastel-soft overflow-x-hidden">
+<body class="bg-ivoire text-[#2f2826] font-sans antialiased min-h-screen flex flex-col justify-between selection:bg-bordeaux-light overflow-x-hidden">
 
     <!-- Conteneur principal centré -->
     <main class="flex-grow flex flex-col items-center justify-center px-4 pt-12 pb-8 sm:pt-16">
         
-        <!-- En-tête : Titre principal et Date -->
+        <!-- En-tête : Alliances, Titre et Date -->
         <header class="text-center mb-10 sm:mb-12 max-w-2xl mx-auto">
-            <!-- Petit ornement floral minimaliste en SVG -->
-            <div class="flex justify-center mb-3 text-pastel-main">
-                <svg class="w-8 h-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M12 22v-9" />
-                    <path d="M12 13c-2.5 0-4.5-2-4.5-4.5S9.5 4 12 4s4.5 2 4.5 4.5S14.5 13 12 13z" />
-                    <path d="M12 18c-3 0-5.5-1.5-6.5-4 2.5-.5 5 .5 6.5 2.5" />
-                    <path d="M12 18c3 0 5.5-1.5 6.5-4-2.5-.5-5 .5-6.5 2.5" />
+            <!-- Alliances entremêlées couleur bordeaux -->
+            <div class="flex justify-center mb-4 text-bordeaux" aria-hidden="true">
+                <svg class="w-16 h-10" viewBox="0 0 80 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <!-- Anneau gauche -->
+                    <circle cx="31" cy="25" r="14" />
+                    <!-- Anneau droit -->
+                    <circle cx="49" cy="25" r="14" />
+                    <!-- Petit effet de diamant sobre sur l'anneau gauche -->
+                    <path d="M27 11.5l4-5 4 5" stroke-width="1.6" />
+                    <path d="M26 11.5h10" stroke-width="1.4" />
+                    <!-- Entrelacement : petit passage du trait droit par-dessus en bas -->
+                    <path d="M35.5 28.5a14 14 0 0 0 9.5 10" stroke="#faf7f2" stroke-width="5" />
+                    <path d="M35.5 28.5a14 14 0 0 0 9.5 10" stroke="currentColor" stroke-width="2.2" />
                 </svg>
             </div>
 
-            <h1 class="font-script text-5xl sm:text-6xl md:text-7xl font-normal text-[#2c2829] mb-4 leading-tight px-2">
-                Mariage de Fred et Roro
+            <h1 class="font-script text-5xl sm:text-6xl md:text-7xl font-normal text-[#2b2123] mb-3 leading-tight px-2">
+                Mariage de Frédérike et Romain
             </h1>
             
-            <div class="flex items-center justify-center gap-3 text-pastel-dark">
-                <span class="h-[1px] w-8 bg-pastel-main"></span>
-                <p class="text-sm sm:text-base font-light tracking-[0.2em] uppercase text-[#5c5255]">
+            <div class="flex items-center justify-center gap-3 text-bordeaux">
+                <span class="h-[1px] w-8 bg-bordeaux/40"></span>
+                <p class="font-sans text-xs sm:text-sm font-normal tracking-[0.22em] uppercase text-[#5a4a4d]">
                     17 juillet 2027
                 </p>
-                <span class="h-[1px] w-8 bg-pastel-main"></span>
+                <span class="h-[1px] w-8 bg-bordeaux/40"></span>
             </div>
         </header>
 
-        <!-- Carte blanche contenant le formulaire -->
-        <div class="w-full max-w-lg bg-white rounded-2xl shadow-[0_8px_30px_rgb(238,184,196,0.18)] border border-pastel-soft p-6 sm:p-10 transition-all duration-300 relative z-10">
+        <!-- Carte du formulaire -->
+        <div class="w-full max-w-xl bg-white/95 rounded-2xl shadow-[0_10px_35px_rgba(110,31,48,0.08)] border border-[#ebe3d7] p-6 sm:p-10 relative z-10">
             
-            <!-- Formulaire -->
             <form id="rsvp-form" class="space-y-8">
-                <!-- Champs cachés de configuration pour Web3Forms -->
+                <!-- Configuration Web3Forms -->
                 <input type="hidden" name="access_key" id="access_key" value="5079a686-5961-4e91-b97c-3554d82eb9d7">
-                <input type="hidden" name="subject" value="Nouvelle réponse RSVP — Mariage de Fred et Roro">
-                <input type="hidden" name="from_name" value="Faire-part Fred & Roro">
-                <!-- Protection anti-spam discrète (honeypot) -->
+                <input type="hidden" name="subject" value="Nouvelle réponse RSVP — Mariage de Frédérike et Romain">
+                <input type="hidden" name="from_name" value="Mariage Frédérike & Romain">
+                <!-- Anti-spam discret -->
                 <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
 
                 <!-- Question 1 : Nom et prénom -->
                 <div class="space-y-2.5">
-                    <label for="nom_prenom" class="block text-sm sm:text-base font-medium text-[#3d3638]">
-                        1. Quel est ton nom et ton prénom ? <span class="text-pastel-dark">*</span>
+                    <label for="nom_prenom" class="block text-sm sm:text-base font-medium text-[#2f2826]">
+                        1. Quel est ton nom et prénom ? <span class="text-bordeaux">*</span>
                     </label>
                     <input 
                         type="text" 
@@ -85,86 +91,102 @@
                         name="Nom_et_Prenom" 
                         required 
                         placeholder="Ex. Camille Dupont"
-                        class="w-full px-4 py-3.5 rounded-xl bg-pastel-light border border-pastel-soft text-[#2c2829] placeholder-[#b3a6aa] focus:outline-none focus:border-pastel-main focus:ring-2 focus:ring-pastel-soft transition-all duration-200"
+                        class="w-full px-4 py-3.5 rounded-xl bg-ivoire/70 border border-[#e2d8cb] text-[#2f2826] placeholder-[#a89b94] focus:outline-none focus:border-bordeaux focus:ring-2 focus:ring-bordeaux/15 transition-all duration-200"
                     >
                 </div>
 
                 <!-- Question 2 : Choix du menu -->
                 <div class="space-y-3">
-                    <span class="block text-sm sm:text-base font-medium text-[#3d3638]">
-                        2. Quel menu souhaites-tu ? <span class="text-pastel-dark">*</span>
+                    <span class="block text-sm sm:text-base font-medium text-[#2f2826]">
+                        2. Quel menu souhaites-tu ? <span class="text-bordeaux">*</span>
                     </span>
                     
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
-                        <!-- Option Menu 1 -->
-                        <label class="relative flex items-center p-4 rounded-xl border border-pastel-soft bg-pastel-light/60 hover:bg-pastel-soft/40 cursor-pointer transition-all duration-200 has-[:checked]:border-pastel-dark has-[:checked]:bg-pastel-soft/50 has-[:checked]:shadow-sm">
+                    <div class="space-y-3">
+                        <!-- Option 1 -->
+                        <label class="relative flex items-start p-4 rounded-xl border border-[#e2d8cb] bg-ivoire/50 hover:bg-bordeaux-light/60 cursor-pointer transition-all duration-200 has-[:checked]:border-bordeaux has-[:checked]:bg-bordeaux-light/70 has-[:checked]:shadow-sm">
                             <input 
                                 type="radio" 
                                 name="Menu_choisi" 
-                                value="Menu 1" 
+                                value="Brochette de picanha de bœuf, sauce chimichurri, gratin dauphinois" 
                                 required 
                                 class="peer sr-only"
                             >
-                            <span class="w-5 h-5 rounded-full border-2 border-pastel-main flex items-center justify-center mr-3 peer-checked:border-pastel-dark transition-colors">
-                                <span class="w-2.5 h-2.5 rounded-full bg-pastel-dark opacity-0 transition-opacity"></span>
+                            <span class="mt-0.5 flex-shrink-0 w-5 h-5 rounded-full border-2 border-[#c7b3b7] flex items-center justify-center mr-3.5 peer-checked:border-bordeaux transition-colors">
+                                <span class="radio-dot w-2.5 h-2.5 rounded-full bg-bordeaux opacity-0 transition-opacity"></span>
                             </span>
-                            <span class="text-sm sm:text-base font-medium text-[#2c2829]">Menu 1</span>
+                            <span class="text-sm sm:text-base text-[#2f2826] leading-snug">
+                                Brochette de picanha de bœuf, sauce chimichurri, gratin dauphinois
+                            </span>
                         </label>
 
-                        <!-- Option Menu 2 -->
-                        <label class="relative flex items-center p-4 rounded-xl border border-pastel-soft bg-pastel-light/60 hover:bg-pastel-soft/40 cursor-pointer transition-all duration-200 has-[:checked]:border-pastel-dark has-[:checked]:bg-pastel-soft/50 has-[:checked]:shadow-sm">
+                        <!-- Option 2 -->
+                        <label class="relative flex items-start p-4 rounded-xl border border-[#e2d8cb] bg-ivoire/50 hover:bg-bordeaux-light/60 cursor-pointer transition-all duration-200 has-[:checked]:border-bordeaux has-[:checked]:bg-bordeaux-light/70 has-[:checked]:shadow-sm">
                             <input 
                                 type="radio" 
                                 name="Menu_choisi" 
-                                value="Menu 2" 
+                                value="Duo de saumon et crevettes, risotto" 
                                 required 
                                 class="peer sr-only"
                             >
-                            <span class="w-5 h-5 rounded-full border-2 border-pastel-main flex items-center justify-center mr-3 peer-checked:border-pastel-dark transition-colors">
-                                <span class="w-2.5 h-2.5 rounded-full bg-pastel-dark opacity-0 transition-opacity"></span>
+                            <span class="mt-0.5 flex-shrink-0 w-5 h-5 rounded-full border-2 border-[#c7b3b7] flex items-center justify-center mr-3.5 peer-checked:border-bordeaux transition-colors">
+                                <span class="radio-dot w-2.5 h-2.5 rounded-full bg-bordeaux opacity-0 transition-opacity"></span>
                             </span>
-                            <span class="text-sm sm:text-base font-medium text-[#2c2829]">Menu 2</span>
+                            <span class="text-sm sm:text-base text-[#2f2826] leading-snug">
+                                Duo de saumon et crevettes, risotto
+                            </span>
                         </label>
                     </div>
                 </div>
 
-                <!-- Zone d'affichage d'erreur éventuelle -->
-                <div id="error-message" class="hidden p-3.5 rounded-xl bg-red-50 border border-red-200 text-red-700 text-sm text-center"></div>
+                <!-- Question 3 : Allergie particulière (facultatif) -->
+                <div class="space-y-2.5">
+                    <label for="allergies" class="block text-sm sm:text-base font-medium text-[#2f2826]">
+                        3. As-tu une allergie particulière ? <span class="text-xs font-normal text-[#7f716c]">(facultatif)</span>
+                    </label>
+                    <input 
+                        type="text" 
+                        id="allergies" 
+                        name="Allergies" 
+                        placeholder="Ex. arachides, lactose, aucune..."
+                        class="w-full px-4 py-3.5 rounded-xl bg-ivoire/70 border border-[#e2d8cb] text-[#2f2826] placeholder-[#a89b94] focus:outline-none focus:border-bordeaux focus:ring-2 focus:ring-bordeaux/15 transition-all duration-200"
+                    >
+                </div>
 
-                <!-- Bouton d'envoi et lien d'informations -->
+                <!-- Zone d'erreur -->
+                <div id="error-message" class="hidden p-3.5 rounded-xl bg-red-50 border border-red-200 text-red-800 text-sm text-center"></div>
+
+                <!-- Bouton d'envoi + lien d'infos -->
                 <div class="pt-2 space-y-4">
                     <button 
                         type="submit" 
                         id="submit-btn"
-                        class="w-full py-3.5 px-6 rounded-xl bg-pastel-main hover:bg-pastel-hover active:scale-[0.99] text-[#2c2829] font-medium tracking-wide shadow-sm transition-all duration-200 flex items-center justify-center gap-2 cursor-pointer"
+                        class="w-full py-3.5 px-6 rounded-xl bg-bordeaux hover:bg-bordeaux-hover active:scale-[0.99] text-white font-medium tracking-wide shadow-sm transition-all duration-200 flex items-center justify-center gap-2 cursor-pointer"
                     >
                         <span id="btn-text">Envoyer ma réponse</span>
-                        <!-- Icône de chargement masquée par défaut -->
-                        <svg id="btn-spinner" class="hidden animate-spin h-5 w-5 text-[#2c2829]" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                        <svg id="btn-spinner" class="hidden animate-spin h-5 w-5 text-white" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
                             <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
                             <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
                         </svg>
                     </button>
 
-                    <!-- Phrase avec lien fictif vers les informations du mariage -->
-                    <p class="text-center text-xs sm:text-sm text-[#7a6f72] font-light">
-                        Tu trouveras toutes les infos nécessaires 
-                        <a href="https://exemple.fr/infos-mariage" target="_blank" rel="noopener noreferrer" class="text-pastel-dark font-medium underline decoration-pastel-main underline-offset-4 hover:text-[#2c2829] transition-colors">
+                    <p class="text-center text-xs sm:text-sm text-[#6b5d5a] font-light">
+                        Tu trouveras toutes les informations nécessaires 
+                        <a href="https://exemple.fr/infos-mariage" target="_blank" rel="noopener noreferrer" class="text-bordeaux font-medium underline decoration-bordeaux/40 underline-offset-4 hover:decoration-bordeaux transition-colors">
                             en cliquant ici
-                        </a>.
+                        </a>
                     </p>
                 </div>
             </form>
 
-            <!-- Écran de confirmation (affiché après l'envoi réussi) -->
+            <!-- Message de confirmation après envoi -->
             <div id="success-message" class="hidden text-center py-6 space-y-4">
-                <div class="w-14 h-14 rounded-full bg-pastel-soft text-pastel-dark flex items-center justify-center mx-auto">
+                <div class="w-14 h-14 rounded-full bg-bordeaux-light text-bordeaux flex items-center justify-center mx-auto">
                     <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
                     </svg>
                 </div>
-                <h2 class="font-script text-4xl text-[#2c2829]">Merci beaucoup !</h2>
-                <p class="text-[#5c5255] text-sm sm:text-base leading-relaxed">
+                <h2 class="font-script text-4xl text-[#2b2123]">Merci beaucoup !</h2>
+                <p class="text-[#5a4a4d] text-sm sm:text-base leading-relaxed">
                     Ta réponse a bien été enregistrée.<br>
                     Nous avons hâte de célébrer ce jour avec toi !
                 </p>
@@ -172,7 +194,7 @@
                     <button 
                         type="button" 
                         id="reset-btn"
-                        class="text-xs text-pastel-dark hover:underline cursor-pointer"
+                        class="text-xs text-bordeaux hover:underline cursor-pointer"
                     >
                         Envoyer une autre réponse
                     </button>
@@ -182,191 +204,101 @@
         </div>
     </main>
 
-    <!-- Bas de page avec pied de page et parterre floral pastel -->
-    <div class="w-full mt-8 relative">
-        <!-- Pied de page discret avec lien WhatsApp -->
-        <footer class="text-center pb-4 px-4 text-xs text-[#8c8083] relative z-10">
-            <span>Fred & Roro • 17.07.2027 • </span>
+    <!-- Bas de page : Crédit + Lys en dessin sobre -->
+    <div class="w-full mt-10 relative">
+        <footer class="text-center pb-3 px-4 text-xs text-[#7d6f6a] relative z-10">
+            <span>Frédérike et Romain • 17/07/2027 • </span>
             <a 
-                href="https://wa.me/33763346921" 
+                href="https://wa.me/33783909121" 
                 target="_blank" 
                 rel="noopener noreferrer" 
-                class="text-pastel-dark hover:text-[#2c2829] underline decoration-pastel-main/70 underline-offset-2 transition-colors"
+                class="text-bordeaux hover:text-bordeaux-hover underline decoration-bordeaux/40 underline-offset-2 transition-colors"
             >
                 Signaler une erreur
             </a>
         </footer>
 
-        <!-- Parterre de fleurs et feuillages pastel sur toute la largeur -->
+        <!-- Lys dessinés de façon sobre en bas de page -->
         <div class="w-full overflow-hidden leading-none pointer-events-none select-none" aria-hidden="true">
-            <svg class="w-full h-24 sm:h-32 md:h-36 object-cover" viewBox="0 0 1440 160" preserveAspectRatio="xMidYMax slice" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <!-- Colline douce en arrière-plan -->
-                <path d="M0 130C240 105 480 145 720 120C960 95 1200 135 1440 115V160H0V130Z" fill="#fae8ec" fill-opacity="0.65"/>
-                <path d="M0 142C320 125 640 155 960 132C1180 118 1320 138 1440 130V160H0V142Z" fill="#f5d5dc" fill-opacity="0.55"/>
+            <svg class="w-full h-24 sm:h-28 md:h-32" viewBox="0 0 1440 130" preserveAspectRatio="xMidYMax slice" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <!-- Ligne d'horizon très fine -->
+                <path d="M0 112 Q360 98 720 110 T1440 106 L1440 130 L0 130 Z" fill="#f3ede4" />
 
-                <!-- Tiges et feuillages vert sauge doux -->
-                <g stroke="#b8cbb8" stroke-width="2" stroke-linecap="round">
-                    <path d="M90 160C90 130 80 105 70 85"/>
-                    <path d="M180 160C185 125 195 100 205 75"/>
-                    <path d="M310 160C305 135 295 110 285 92"/>
-                    <path d="M440 160C445 120 455 95 465 70"/>
-                    <path d="M580 160C575 130 568 108 560 90"/>
-                    <path d="M720 160C720 122 728 95 735 68"/>
-                    <path d="M860 160C855 132 845 110 835 88"/>
-                    <path d="M1000 160C1005 125 1018 98 1028 74"/>
-                    <path d="M1140 160C1135 135 1125 112 1115 92"/>
-                    <path d="M1280 160C1285 122 1295 96 1305 72"/>
-                    <path d="M1380 160C1375 135 1365 112 1358 94"/>
+                <!-- Lys gauche (trait fin sobre) -->
+                <g transform="translate(220, 26)" stroke="#6e1f30" stroke-width="1.3" stroke-opacity="0.55" stroke-linecap="round" stroke-linejoin="round">
+                    <!-- Tige et feuilles -->
+                    <path d="M0 104 C-4 76 -2 50 0 34" stroke="#7c8778" />
+                    <path d="M-2 78 C-26 68 -36 52 -42 38 C-24 44 -10 56 -2 78 Z" stroke="#7c8778" fill="#faf7f2" />
+                    <path d="M0 72 C24 62 36 46 42 32 C22 38 8 52 0 72 Z" stroke="#7c8778" fill="#faf7f2" />
+                    <!-- Pétales du lys -->
+                    <path d="M0 34 C-14 20 -18 4 0 0 C18 4 14 20 0 34 Z" fill="#faf7f2" />
+                    <path d="M0 34 C-20 30 -34 18 -38 8 C-22 6 -10 16 0 34 Z" fill="#faf7f2" />
+                    <path d="M0 34 C20 30 34 18 38 8 C22 6 10 16 0 34 Z" fill="#faf7f2" />
+                    <path d="M0 34 C-16 42 -26 42 -32 34 C-20 26 -10 26 0 34 Z" fill="#faf7f2" />
+                    <path d="M0 34 C16 42 26 42 32 34 C20 26 10 26 0 34 Z" fill="#faf7f2" />
+                    <!-- Étamines fines -->
+                    <path d="M0 30 C-4 18 -6 14 -8 12" />
+                    <path d="M0 30 C4 18 6 14 8 12" />
+                    <path d="M0 30 L0 10" />
+                    <circle cx="-8" cy="12" r="1.4" fill="#6e1f30" fill-opacity="0.55" />
+                    <circle cx="8" cy="12" r="1.4" fill="#6e1f30" fill-opacity="0.55" />
+                    <circle cx="0" cy="10" r="1.4" fill="#6e1f30" fill-opacity="0.55" />
                 </g>
 
-                <!-- Feuilles vert sauge et eucalyptus pastel -->
-                <g fill="#cad9ca" fill-opacity="0.85">
-                    <ellipse cx="62" cy="118" rx="14" ry="6" transform="rotate(-35 62 118)"/>
-                    <ellipse cx="102" cy="128" rx="15" ry="6" transform="rotate(30 102 128)"/>
-                    <ellipse cx="172" cy="112" rx="16" ry="7" transform="rotate(-40 172 112)"/>
-                    <ellipse cx="215" cy="122" rx="14" ry="6" transform="rotate(28 215 122)"/>
-                    <ellipse cx="275" cy="125" rx="15" ry="6" transform="rotate(-32 275 125)"/>
-                    <ellipse cx="322" cy="132" rx="14" ry="6" transform="rotate(35 322 132)"/>
-                    <ellipse cx="430" cy="110" rx="16" ry="7" transform="rotate(-38 430 110)"/>
-                    <ellipse cx="476" cy="118" rx="15" ry="6" transform="rotate(30 476 118)"/>
-                    <ellipse cx="550" cy="124" rx="14" ry="6" transform="rotate(-30 550 124)"/>
-                    <ellipse cx="708" cy="108" rx="16" ry="7" transform="rotate(-42 708 108)"/>
-                    <ellipse cx="748" cy="116" rx="15" ry="6" transform="rotate(32 748 116)"/>
-                    <ellipse cx="825" cy="122" rx="14" ry="6" transform="rotate(-34 825 122)"/>
-                    <ellipse cx="990" cy="112" rx="16" ry="7" transform="rotate(-36 990 112)"/>
-                    <ellipse cx="1038" cy="120" rx="15" ry="6" transform="rotate(28 1038 120)"/>
-                    <ellipse cx="1105" cy="126" rx="14" ry="6" transform="rotate(-32 1105 126)"/>
-                    <ellipse cx="1270" cy="110" rx="16" ry="7" transform="rotate(-38 1270 110)"/>
-                    <ellipse cx="1315" cy="118" rx="15" ry="6" transform="rotate(30 1315 118)"/>
-                    <ellipse cx="1348" cy="125" rx="14" ry="6" transform="rotate(-30 1348 125)"/>
+                <!-- Petit lys centre-gauche -->
+                <g transform="translate(500, 44) scale(0.78)" stroke="#6e1f30" stroke-width="1.4" stroke-opacity="0.45" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M0 112 C4 82 2 52 0 34" stroke="#7c8778" />
+                    <path d="M2 74 C-22 64 -32 48 -36 36 C-20 42 -8 54 2 74 Z" stroke="#7c8778" fill="#faf7f2" />
+                    <path d="M0 34 C-14 20 -18 4 0 0 C18 4 14 20 0 34 Z" fill="#faf7f2" />
+                    <path d="M0 34 C-20 30 -34 18 -38 8 C-22 6 -10 16 0 34 Z" fill="#faf7f2" />
+                    <path d="M0 34 C20 30 34 18 38 8 C22 6 10 16 0 34 Z" fill="#faf7f2" />
+                    <path d="M0 30 C-4 18 -6 14 -8 12" />
+                    <path d="M0 30 C4 18 6 14 8 12" />
+                    <circle cx="-8" cy="12" r="1.5" fill="#6e1f30" fill-opacity="0.45" />
+                    <circle cx="8" cy="12" r="1.5" fill="#6e1f30" fill-opacity="0.45" />
                 </g>
 
-                <!-- Fleurs 1 : Grandes pivoines / roses pastel (Gauche & Droite) -->
-                <g transform="translate(205, 75)">
-                    <circle cx="0" cy="-10" r="11" fill="#f4c7d2"/>
-                    <circle cx="10" cy="-3" r="11" fill="#f7d3dc"/>
-                    <circle cx="6" cy="9" r="11" fill="#f4c7d2"/>
-                    <circle cx="-6" cy="9" r="11" fill="#f7d3dc"/>
-                    <circle cx="-10" cy="-3" r="11" fill="#f4c7d2"/>
-                    <circle cx="0" cy="0" r="6" fill="#fbe7c6"/>
+                <!-- Petit lys centre-droit -->
+                <g transform="translate(940, 42) scale(0.8)" stroke="#6e1f30" stroke-width="1.4" stroke-opacity="0.45" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M0 114 C-3 84 -1 54 0 34" stroke="#7c8778" />
+                    <path d="M0 74 C22 64 32 48 36 36 C20 42 8 54 0 74 Z" stroke="#7c8778" fill="#faf7f2" />
+                    <path d="M0 34 C-14 20 -18 4 0 0 C18 4 14 20 0 34 Z" fill="#faf7f2" />
+                    <path d="M0 34 C-20 30 -34 18 -38 8 C-22 6 -10 16 0 34 Z" fill="#faf7f2" />
+                    <path d="M0 34 C20 30 34 18 38 8 C22 6 10 16 0 34 Z" fill="#faf7f2" />
+                    <path d="M0 30 C-4 18 -6 14 -8 12" />
+                    <path d="M0 30 C4 18 6 14 8 12" />
+                    <circle cx="-8" cy="12" r="1.5" fill="#6e1f30" fill-opacity="0.45" />
+                    <circle cx="8" cy="12" r="1.5" fill="#6e1f30" fill-opacity="0.45" />
                 </g>
 
-                <g transform="translate(465, 70)">
-                    <circle cx="0" cy="-12" r="12" fill="#eeb8c4"/>
-                    <circle cx="11" cy="-4" r="12" fill="#f5ccd5"/>
-                    <circle cx="7" cy="10" r="12" fill="#eeb8c4"/>
-                    <circle cx="-7" cy="10" r="12" fill="#f5ccd5"/>
-                    <circle cx="-11" cy="-4" r="12" fill="#eeb8c4"/>
-                    <circle cx="0" cy="0" r="6.5" fill="#f9e0b8"/>
+                <!-- Lys droit (trait fin sobre) -->
+                <g transform="translate(1220, 24)" stroke="#6e1f30" stroke-width="1.3" stroke-opacity="0.55" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M0 106 C4 78 2 52 0 34" stroke="#7c8778" />
+                    <path d="M2 80 C26 70 36 54 42 40 C24 46 10 58 2 80 Z" stroke="#7c8778" fill="#faf7f2" />
+                    <path d="M0 74 C-24 64 -36 48 -42 34 C-22 40 -8 54 0 74 Z" stroke="#7c8778" fill="#faf7f2" />
+                    <path d="M0 34 C-14 20 -18 4 0 0 C18 4 14 20 0 34 Z" fill="#faf7f2" />
+                    <path d="M0 34 C-20 30 -34 18 -38 8 C-22 6 -10 16 0 34 Z" fill="#faf7f2" />
+                    <path d="M0 34 C20 30 34 18 38 8 C22 6 10 16 0 34 Z" fill="#faf7f2" />
+                    <path d="M0 34 C-16 42 -26 42 -32 34 C-20 26 -10 26 0 34 Z" fill="#faf7f2" />
+                    <path d="M0 34 C16 42 26 42 32 34 C20 26 10 26 0 34 Z" fill="#faf7f2" />
+                    <path d="M0 30 C-4 18 -6 14 -8 12" />
+                    <path d="M0 30 C4 18 6 14 8 12" />
+                    <path d="M0 30 L0 10" />
+                    <circle cx="-8" cy="12" r="1.4" fill="#6e1f30" fill-opacity="0.55" />
+                    <circle cx="8" cy="12" r="1.4" fill="#6e1f30" fill-opacity="0.55" />
+                    <circle cx="0" cy="10" r="1.4" fill="#6e1f30" fill-opacity="0.55" />
                 </g>
 
-                <g transform="translate(735, 68)">
-                    <circle cx="0" cy="-12" r="12" fill="#f4c7d2"/>
-                    <circle cx="11" cy="-4" r="12" fill="#fae0e6"/>
-                    <circle cx="7" cy="10" r="12" fill="#f4c7d2"/>
-                    <circle cx="-7" cy="10" r="12" fill="#fae0e6"/>
-                    <circle cx="-11" cy="-4" r="12" fill="#f4c7d2"/>
-                    <circle cx="0" cy="0" r="6" fill="#fbe7c6"/>
-                </g>
-
-                <g transform="translate(1028, 74)">
-                    <circle cx="0" cy="-11" r="11.5" fill="#eeb8c4"/>
-                    <circle cx="10.5" cy="-3.5" r="11.5" fill="#f5ccd5"/>
-                    <circle cx="6.5" cy="9.5" r="11.5" fill="#eeb8c4"/>
-                    <circle cx="-6.5" cy="9.5" r="11.5" fill="#f5ccd5"/>
-                    <circle cx="-10.5" cy="-3.5" r="11.5" fill="#eeb8c4"/>
-                    <circle cx="0" cy="0" r="6" fill="#f9e0b8"/>
-                </g>
-
-                <g transform="translate(1305, 72)">
-                    <circle cx="0" cy="-11" r="11" fill="#f4c7d2"/>
-                    <circle cx="10" cy="-3" r="11" fill="#f7d3dc"/>
-                    <circle cx="6" cy="9" r="11" fill="#f4c7d2"/>
-                    <circle cx="-6" cy="9" r="11" fill="#f7d3dc"/>
-                    <circle cx="-10" cy="-3" r="11" fill="#f4c7d2"/>
-                    <circle cx="0" cy="0" r="6" fill="#fbe7c6"/>
-                </g>
-
-                <!-- Fleurs 2 : Fleurs pêche doux et blanc cassé -->
-                <g transform="translate(70, 85)">
-                    <circle cx="0" cy="-8" r="8.5" fill="#fbe2d8"/>
-                    <circle cx="8" cy="-2" r="8.5" fill="#fffaf9"/>
-                    <circle cx="5" cy="7" r="8.5" fill="#fbe2d8"/>
-                    <circle cx="-5" cy="7" r="8.5" fill="#fffaf9"/>
-                    <circle cx="-8" cy="-2" r="8.5" fill="#fbe2d8"/>
-                    <circle cx="0" cy="0" r="4.5" fill="#f3c69f"/>
-                </g>
-
-                <g transform="translate(285, 92)">
-                    <circle cx="0" cy="-8" r="8.5" fill="#fffaf9"/>
-                    <circle cx="8" cy="-2" r="8.5" fill="#fae8ec"/>
-                    <circle cx="5" cy="7" r="8.5" fill="#fffaf9"/>
-                    <circle cx="-5" cy="7" r="8.5" fill="#fae8ec"/>
-                    <circle cx="-8" cy="-2" r="8.5" fill="#fffaf9"/>
-                    <circle cx="0" cy="0" r="4.5" fill="#f5d0a9"/>
-                </g>
-
-                <g transform="translate(560, 90)">
-                    <circle cx="0" cy="-8" r="8.5" fill="#fbe2d8"/>
-                    <circle cx="8" cy="-2" r="8.5" fill="#fffaf9"/>
-                    <circle cx="5" cy="7" r="8.5" fill="#fbe2d8"/>
-                    <circle cx="-5" cy="7" r="8.5" fill="#fffaf9"/>
-                    <circle cx="-8" cy="-2" r="8.5" fill="#fbe2d8"/>
-                    <circle cx="0" cy="0" r="4.5" fill="#f3c69f"/>
-                </g>
-
-                <g transform="translate(835, 88)">
-                    <circle cx="0" cy="-8" r="8.5" fill="#fffaf9"/>
-                    <circle cx="8" cy="-2" r="8.5" fill="#fae8ec"/>
-                    <circle cx="5" cy="7" r="8.5" fill="#fffaf9"/>
-                    <circle cx="-5" cy="7" r="8.5" fill="#fae8ec"/>
-                    <circle cx="-8" cy="-2" r="8.5" fill="#fffaf9"/>
-                    <circle cx="0" cy="0" r="4.5" fill="#f5d0a9"/>
-                </g>
-
-                <g transform="translate(1115, 92)">
-                    <circle cx="0" cy="-8" r="8.5" fill="#fbe2d8"/>
-                    <circle cx="8" cy="-2" r="8.5" fill="#fffaf9"/>
-                    <circle cx="5" cy="7" r="8.5" fill="#fbe2d8"/>
-                    <circle cx="-5" cy="7" r="8.5" fill="#fffaf9"/>
-                    <circle cx="-8" cy="-2" r="8.5" fill="#fbe2d8"/>
-                    <circle cx="0" cy="0" r="4.5" fill="#f3c69f"/>
-                </g>
-
-                <g transform="translate(1358, 94)">
-                    <circle cx="0" cy="-8" r="8.5" fill="#fffaf9"/>
-                    <circle cx="8" cy="-2" r="8.5" fill="#fae8ec"/>
-                    <circle cx="5" cy="7" r="8.5" fill="#fffaf9"/>
-                    <circle cx="-5" cy="7" r="8.5" fill="#fae8ec"/>
-                    <circle cx="-8" cy="-2" r="8.5" fill="#fffaf9"/>
-                    <circle cx="0" cy="0" r="4.5" fill="#f5d0a9"/>
-                </g>
-
-                <!-- Petits boutons de fleurs et gypsophile dispersés -->
-                <g fill="#ffffff" fill-opacity="0.9">
-                    <circle cx="135" cy="115" r="4"/>
-                    <circle cx="145" cy="108" r="3"/>
-                    <circle cx="375" cy="112" r="4"/>
-                    <circle cx="386" cy="118" r="3"/>
-                    <circle cx="645" cy="110" r="4"/>
-                    <circle cx="656" cy="116" r="3"/>
-                    <circle cx="925" cy="114" r="4"/>
-                    <circle cx="935" cy="107" r="3"/>
-                    <circle cx="1205" cy="112" r="4"/>
-                    <circle cx="1215" cy="118" r="3"/>
-                </g>
-                <g fill="#e5a3b2">
-                    <circle cx="140" cy="122" r="4.5"/>
-                    <circle cx="380" cy="124" r="4.5"/>
-                    <circle cx="650" cy="122" r="4.5"/>
-                    <circle cx="930" cy="120" r="4.5"/>
-                    <circle cx="1210" cy="124" r="4.5"/>
+                <!-- Petits bourgeons de lys sobres -->
+                <g stroke="#7c8778" stroke-width="1.2" stroke-opacity="0.45" fill="#faf7f2" stroke-linecap="round">
+                    <path d="M720 120 L720 82" />
+                    <path d="M720 84 C713 76 714 64 720 58 C726 64 727 76 720 84 Z" stroke="#6e1f30" stroke-opacity="0.45" />
                 </g>
             </svg>
         </div>
     </div>
 
-    <!-- Script de gestion de l'envoi vers Web3Forms -->
+    <!-- Script d'envoi vers Web3Forms -->
     <script>
         document.addEventListener('DOMContentLoaded', () => {
             const form = document.getElementById('rsvp-form');
@@ -376,14 +308,12 @@
             const errorMessage = document.getElementById('error-message');
             const successMessage = document.getElementById('success-message');
             const resetBtn = document.getElementById('reset-btn');
-            const accessKeyInput = document.getElementById('access_key');
 
-            // Gestion visuelle du point intérieur des boutons radio sélectionnés
             const radioInputs = document.querySelectorAll('input[type="radio"][name="Menu_choisi"]');
             radioInputs.forEach(radio => {
                 radio.addEventListener('change', () => {
                     radioInputs.forEach(r => {
-                        const dot = r.parentElement.querySelector('span span');
+                        const dot = r.parentElement.querySelector('.radio-dot');
                         if (r.checked) {
                             dot.classList.remove('opacity-0');
                             dot.classList.add('opacity-100');
@@ -395,19 +325,10 @@
                 });
             });
 
-            // Interception de la soumission du formulaire
             form.addEventListener('submit', async (e) => {
                 e.preventDefault();
                 errorMessage.classList.add('hidden');
 
-                // Vérification que la clé Web3Forms a bien été renseignée
-                if (accessKeyInput.value === 'VOTRE_CLE_WEB3FORMS_ICI' || accessKeyInput.value.trim() === '') {
-                    errorMessage.innerHTML = '<strong>Configuration incomplète :</strong> Pensez à remplacer <code>VOTRE_CLE_WEB3FORMS_ICI</code> dans le code HTML par votre clé gratuite obtenue sur <a href="https://web3forms.com" target="_blank" class="underline font-medium">web3forms.com</a>.';
-                    errorMessage.classList.remove('hidden');
-                    return;
-                }
-
-                // Activation de l'état de chargement
                 submitBtn.disabled = true;
                 btnText.textContent = 'Envoi en cours...';
                 btnSpinner.classList.remove('hidden');
@@ -429,7 +350,6 @@
                     const result = await response.json();
 
                     if (response.status === 200 && result.success) {
-                        // Succès : on masque le formulaire et on affiche le message de remerciement
                         form.classList.add('hidden');
                         successMessage.classList.remove('hidden');
                     } else {
@@ -439,18 +359,16 @@
                     errorMessage.textContent = 'Impossible d\'envoyer la réponse pour le moment : ' + error.message;
                     errorMessage.classList.remove('hidden');
                 } finally {
-                    // Réinitialisation du bouton
                     submitBtn.disabled = false;
                     btnText.textContent = 'Envoyer ma réponse';
                     btnSpinner.classList.add('hidden');
                 }
             });
 
-            // Permettre de soumettre une nouvelle réponse (pratique pour tester ou pour un couple)
             resetBtn.addEventListener('click', () => {
                 form.reset();
                 radioInputs.forEach(r => {
-                    const dot = r.parentElement.querySelector('span span');
+                    const dot = r.parentElement.querySelector('.radio-dot');
                     dot.classList.remove('opacity-100');
                     dot.classList.add('opacity-0');
                 });
