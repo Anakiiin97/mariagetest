@@ -67,7 +67,7 @@
     <main class="flex-grow flex flex-col items-center justify-center px-4 pt-12 pb-8 sm:pt-16">
         
         <!-- En-tête : Alliances travaillées, Titre et Date -->
-        <header class="text-center mb-10 sm:mb-12 max-w-2xl mx-auto anim-entree">
+        <header class="text-center mb-10 sm:mb-12 max-w-4xl mx-auto anim-entree">
             <!-- Alliances entremêlées plus travaillées -->
             <div class="flex justify-center mb-4" aria-hidden="true">
                 <svg class="w-24 h-12" viewBox="0 0 112 56" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -103,7 +103,7 @@
                 </svg>
             </div>
 
-            <h1 class="font-script text-5xl sm:text-6xl md:text-7xl font-normal text-[#2b1d20] mb-3 leading-tight px-2">
+            <h1 class="font-script text-[2.15rem] sm:text-5xl md:text-6xl lg:text-7xl font-normal text-[#2b1d20] mb-3 leading-tight px-2 sm:whitespace-nowrap">
                 Mariage de Frédérike et Romain
             </h1>
             
@@ -130,7 +130,7 @@
                 <!-- Question 1 : Nom et prénom -->
                 <div class="space-y-2.5">
                     <label for="nom_prenom" class="block text-sm sm:text-base font-medium text-[#2e2426]">
-                        1. Pourriez-vous indiquer votre nom et votre prénom? <span class="text-bordeaux">*</span>
+                        1. Pourriez-vous indiquer votre nom et votre prénom&nbsp;? <span class="text-bordeaux">*</span>
                     </label>
                     <input 
                         type="text" 
@@ -145,7 +145,7 @@
                 <!-- Question 2 : Choix du menu (cartes façon faire-part) -->
                 <div class="space-y-3">
                     <span class="block text-sm sm:text-base font-medium text-[#2e2426]">
-                        2. Quel menu souhaiteriez-vous déguster ? <span class="text-bordeaux">*</span>
+                        2. Quel menu souhaiteriez-vous déguster&nbsp;? <span class="text-bordeaux">*</span>
                     </span>
                     
                     <div class="space-y-3.5">
@@ -164,7 +164,7 @@
                             <div class="flex-1 min-w-0">
                                 <div class="flex items-center justify-between gap-2 mb-1">
                                     <span class="text-[11px] font-medium uppercase tracking-[0.16em] text-or">Option I</span>
-                                    <span class="text-[11px] text-[#7c6a66]">Viande</span>
+                                    <span class="text-[11px] text-[#7c6a66]">Terre</span>
                                 </div>
                                 <span class="block text-sm sm:text-[15px] font-normal text-[#2e2426] leading-snug">
                                     Brochette de picanha de bœuf, sauce chimichurri, gratin dauphinois
@@ -197,15 +197,15 @@
                     </div>
                 </div>
 
-                <!-- Question 3 : Allergies ou intolérances -->
+                <!-- Question 3 : Allergies (facultatif) -->
                 <div class="space-y-2.5">
                     <label for="allergies" class="block text-sm sm:text-base font-medium text-[#2e2426]">
-                        3. Avez-vous des allergies ou des intolérances alimentaires? <span class="text-xs font-normal text-[#7c6a66]">(facultatif)</span>
+                        3. Avez-vous des allergies&nbsp;? <span class="text-xs font-normal text-[#7c6a66]">(facultatif)</span>
                     </label>
                     <input 
                         type="text" 
                         id="allergies" 
-                        name="Allergies_ou_intolerances" 
+                        name="Allergies" 
                         placeholder="Ex. arachides, lactose, aucune..."
                         class="w-full px-4 py-3.5 rounded-xl bg-ivoire border border-champagne text-[#2e2426] placeholder-[#9c8c84] focus:outline-none focus:bg-white focus:border-bordeaux focus:ring-2 focus:ring-bordeaux/15 transition-all duration-200"
                     >
